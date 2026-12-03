@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "category": "library",
+    "keywords": {
+      "en": ["library", "books", "reading room"],
+      "ta": ["நூலகம்", "புத்தகம்"],
+      "te": ["గ్రంథాలయం", "పుస్తకాలు"]
+    },
+    "answer": {
+      "en": "The library is located at [location]. It is open [days] from [opening time] to [closing time].",
+      "ta": "நூலகம் [இடம்] அமைந்துள்ளது. [நாட்கள்] அன்று [தொடக்க நேரம்] முதல் [முடிவு நேரம்] வரை திறந்திருக்கும்.",
+      "te": "గ్రంథాలయం [స్థలం] వద్ద ఉంది. [రోజులు] న [ప్రారంభ సమయం] నుండి [ముగింపు సమయం] వరకు తెరిచి ఉంటుంది."
+    }
+  },
+  {
+    "id": 2,
+    "category": "canteen",
+    "keywords": {
+      "en": ["canteen", "food", "lunch", "cafeteria"],
+      "ta": ["கேன்டீன்", "உணவகம்", "சாப்பாடு"],
+      "te": ["క్యాంటీన్", "భోజనం", "ఫుడ్"]
+    },
+    "answer": {
+      "en": "The canteen is open from [opening time] to [closing time] on working days.",
+      "ta": "உணவகம் வேலை நாட்களில் [தொடக்க நேரம்] முதல் [முடிவு நேரம்] வரை திறந்திருக்கும்.",
+      "te": "క్యాంటీన్ పని దినాల్లో [ప్రారంభ సమయం] నుండి [ముగింపు సమయం] వరకు తెరిచి ఉంటుంది."
+    }
+  },
+  {
+    "id": 3,
+    "category": "procedures",
+    "keywords": {
+      "en": ["bonafide", "certificate", "bona fide"],
+      "ta": ["போனஃபைட்", "சான்றிதழ்"],
+      "te": ["బోనాఫైడ్", "సర్టిఫికేట్"]
+    },
+    "answer": {
+      "en": "To get a bonafide certificate, visit [office name] with your student ID. It usually takes [processing time].",
+      "ta": "போனஃபைட் சான்றிதழ் பெற உங்கள் மாணவர் அடையாள அட்டையுடன் [அலுவலகத்தின் பெயர்] செல்லவும்.",
+      "te": "బోనాఫైడ్ సర్టిఫికేట్ కోసం మీ విద్యార్థి గుర్తింపు కార్డుతో [కార్యాలయ పేరు]ను సందర్శించండి."
+    }
+  },
+  {
+    "id": 4,
+    "category": "classrooms",
+    "keywords": {
+      "en": ["classroom", "class room", "class location"],
+      "ta": ["வகுப்பறை"],
+      "te": ["తరగతి గది"]
+    },
+    "answer": {
+      "en": "Your classes are held in [block name], room [room number]. Check your timetable for details.",
+      "ta": "உங்கள் வகுப்புகள் [கட்டிடப் பெயர்] அறை [எண்] இல் நடைபெறும். விவரங்களுக்கு கால அட்டவணையைப் பார்க்கவும்.",
+      "te": "మీ తరగతులు [భవనం పేరు]లో గది [సంఖ్య]లో జరుగుతాయి. వివరాలకు టైమ్‌టేబుల్ చూడండి."
+    }
+  },
+  {
+    "id": 5,
+    "category": "timetable",
+    "keywords": {
+      "en": ["timetable", "time table", "schedule"],
+      "ta": ["கால அட்டவணை", "நேர அட்டவணை"],
+      "te": ["టైమ్‌టేబుల్", "షెడ్యూల్"]
+    },
+    "answer": {
+      "en": "Your class timetable is available on [where to find it, e.g. student portal].",
+      "ta": "உங்கள் வகுப்பின் கால அட்டவணை [எங்கே கிடைக்கும்] இல் உள்ளது.",
+      "te": "మీ తరగతి టైమ్‌టేబుల్ [ఎక్కడ దొరుకుతుంది]లో ఉంది."
+    }
+  },
+  {
+    "id": 6,
+    "category": "labs",
+    "keywords": {
+      "en": ["lab", "laboratory", "lab timings"],
+      "ta": ["ஆய்வகம்", "லேப்"],
+      "te": ["ల్యాబ్", "ప్రయోగశాల"]
+    },
+    "answer": {
+      "en": "Lab timings are [lab hours] on working days. You may need your ID card to enter.",
+      "ta": "ஆய்வக நேரம் வேலை நாட்களில் [நேரம்]. உள்ளே செல்ல அடையாள அட்டை தேவைப்படலாம்.",
+      "te": "ల్యాబ్ సమయాలు పని దినాల్లో [సమయం]. లోపలికి వెళ్లడానికి గుర్తింపు కార్డు అవసరం కావచ్చు."
+    }
+  },
+  {
+    "id": 7,
+    "category": "library",
+    "keywords": {
+      "en": ["library card", "borrow", "issue book", "borrow book"],
+      "ta": ["நூலக அட்டை", "புத்தகம் எடுக்க"],
+      "te": ["లైబ్రరీ కార్డు", "పుస్తకం తీసుకోవడం"]
+    },
+    "answer": {
+      "en": "To borrow books, bring your student ID to the library desk at [location]. You can borrow [number] books for [days] days.",
+      "ta": "புத்தகம் எடுக்க உங்கள் மாணவர் அடையாள அட்டையுடன் [இடம்] நூலக மேசைக்குச் செல்லவும். [நாட்கள்] நாட்களுக்கு [எண்] புத்தகங்கள் எடுக்கலாம்.",
+      "te": "పుస్తకాలు తీసుకోవడానికి మీ విద్యార్థి గుర్తింపు కార్డుతో [స్థలం]లోని లైబ్రరీ డెస్క్‌కు వెళ్లండి. [రోజులు] రోజులకు [సంఖ్య] పుస్తకాలు తీసుకోవచ్చు."
+    }
+  },
+  {
+    "id": 8,
+    "category": "wifi",
+    "keywords": {
+      "en": ["wifi", "wi-fi", "internet", "wireless"],
+      "ta": ["வைஃபை", "இணையம்"],
+      "te": ["వైఫై", "ఇంటర్నెట్"]
+    },
+    "answer": {
+      "en": "Connect to the [network name] Wi-Fi and log in with your student email and password. For problems, contact [IT helpdesk].",
+      "ta": "[நெட்வொர்க் பெயர்] வைஃபையுடன் இணைத்து மாணவர் மின்னஞ்சல் மற்றும் கடவுச்சொல்லுடன் உள்நுழையவும். சிக்கலுக்கு [IT உதவி மையத்தை] தொடர்பு கொள்ளவும்.",
+      "te": "[నెట్‌వర్క్ పేరు] వైఫైకి కనెక్ట్ చేసి మీ విద్యార్థి ఇమెయిల్, పాస్‌వర్డ్‌తో లాగిన్ అవ్వండి. సమస్యలకు [IT హెల్ప్‌డెస్క్]ను సంప్రదించండి."
+    }
+  },
+  {
+    "id": 9,
+    "category": "id_card",
+    "keywords": {
+      "en": ["id card", "identity card", "student id"],
+      "ta": ["அடையாள அட்டை"],
+      "te": ["గుర్తింపు కార్డు", "ఐడీ కార్డ్"]
+    },
+    "answer": {
+      "en": "To get or replace your student ID card, go to [office name] with [documents]. Replacement fee: [amount].",
+      "ta": "மாணவர் அடையாள அட்டை பெற அல்லது மாற்ற [அலுவலகம்] செல்லவும். கட்டணம்: [தொகை].",
+      "te": "విద్యార్థి గుర్తింపు కార్డు పొందడానికి లేదా మార్చడానికి [కార్యాలయం]ను సందర్శించండి. రుసుము: [మొత్తం]."
+    }
+  },
+  {
+    "id": 10,
+    "category": "fees",
+    "keywords": {
+      "en": ["fee", "fees", "payment", "pay fees"],
+      "ta": ["கட்டணம்", "பணம் செலுத்த"],
+      "te": ["ఫీజు", "రుసుము", "చెల్లింపు"]
+    },
+    "answer": {
+      "en": "Fees can be paid online through [payment portal] or at [accounts office]. Due dates: [dates].",
+      "ta": "கட்டணத்தை [கட்டண இணையதளம்] மூலம் அல்லது [கணக்கு அலுவலகத்தில்] செலுத்தலாம். கடைசி தேதிகள்: [தேதிகள்].",
+      "te": "ఫీజును [చెల్లింపు పోర్టల్] ద్వారా లేదా [అకౌంట్స్ ఆఫీస్] వద్ద చెల్లించవచ్చు. గడువు తేదీలు: [తేదీలు]."
+    }
+  },
+  {
+    "id": 11,
+    "category": "procedures",
+    "keywords": {
+      "en": ["transcript", "marksheet", "mark sheet"],
+      "ta": ["மதிப்பெண் பட்டியல்"],
+      "te": ["మార్క్‌షీట్", "ట్రాన్‌స్క్రిప్ట్"]
+    },
+    "answer": {
+      "en": "Request a transcript or marksheet at [office name] with a written application. Processing takes about [time].",
+      "ta": "எழுத்துப்பூர்வ விண்ணப்பத்துடன் [அலுவலகத்தில்] மதிப்பெண் பட்டியல் கோரவும். [நேரம்] ஆகும்.",
+      "te": "రాతపూర్వక దరఖాస్తుతో [కార్యాలయం] వద్ద మార్క్‌షీట్ కోసం అభ్యర్థించండి. [సమయం] పడుతుంది."
+    }
+  },
+  {
+    "id": 12,
+    "category": "hostel",
+    "keywords": {
+      "en": ["hostel", "accommodation", "hostel room"],
+      "ta": ["விடுதி", "ஹாஸ்டல்"],
+      "te": ["హాస్టల్", "వసతి గృహం"]
+    },
+    "answer": {
+      "en": "Hostel admissions are handled by [hostel office]. Contact them at [contact details] for availability and fees.",
+      "ta": "விடுதி சேர்க்கை [விடுதி அலுவலகத்தால்] கையாளப்படுகிறது. விவரங்களுக்கு [தொடர்பு விவரம்] ஐ அணுகவும்.",
+      "te": "హాస్టల్ ప్రవేశాలను [హాస్టల్ ఆఫీస్] నిర్వహిస్తుంది. వివరాలకు [సంప్రదింపు వివరాలు]ను సంప్రదించండి."
+    }
+  },
+  {
+    "id": 13,
+    "category": "transport",
+    "keywords": {
+      "en": ["bus", "transport", "college bus", "bus pass"],
+      "ta": ["பேருந்து", "பஸ்"],
+      "te": ["బస్సు", "రవాణా"]
+    },
+    "answer": {
+      "en": "College bus routes and timings are listed at [location]. For a bus pass, contact [transport office].",
+      "ta": "கல்லூரி பேருந்து வழித்தடம் மற்றும் நேரம் [இடம்] இல் உள்ளது. பேருந்து அட்டைக்கு [போக்குவரத்து அலுவலகத்தை] தொடர்பு கொள்ளவும்.",
+      "te": "కాలేజీ బస్సు మార్గాలు, సమయాలు [స్థలం]లో ఉన్నాయి. బస్ పాస్ కోసం [రవాణా కార్యాలయాన్ని] సంప్రదించండి."
+    }
+  },
+  {
+    "id": 14,
+    "category": "events",
+    "keywords": {
+      "en": ["event", "events", "fest", "programme"],
+      "ta": ["நிகழ்வு", "விழா"],
+      "te": ["ఈవెంట్", "కార్యక్రమం"]
+    },
+    "answer": {
+      "en": "Upcoming events are posted on [notice board or website]. Check there for dates and registration.",
+      "ta": "வரவிருக்கும் நிகழ்வுகள் [அறிவிப்புப் பலகை அல்லது இணையதளத்தில்] வெளியிடப்படும்.",
+      "te": "రాబోయే ఈవెంట్‌లు [నోటీస్ బోర్డ్ లేదా వెబ్‌సైట్]లో ప్రకటించబడతాయి."
+    }
+  },
+  {
+    "id": 15,
+    "category": "sports",
+    "keywords": {
+      "en": ["sports", "ground", "gym", "playground"],
+      "ta": ["விளையாட்டு", "மைதானம்", "உடற்பயிற்சி"],
+      "te": ["క్రీడలు", "మైదానం", "జిమ్"]
+    },
+    "answer": {
+      "en": "The sports ground and gym are open [timings]. Equipment can be borrowed from [sports office].",
+      "ta": "விளையாட்டு மைதானமும் உடற்பயிற்சி கூடமும் [நேரம்] திறந்திருக்கும்.",
+      "te": "క్రీడా మైదానం, జిమ్ [సమయం] తెరిచి ఉంటాయి."
+    }
+  },
+  {
+    "id": 16,
+    "category": "exams",
+    "keywords": {
+      "en": ["exam", "exams", "examination", "exam date"],
+      "ta": ["தேர்வு", "பரீட்சை"],
+      "te": ["పరీక్ష", "ఎగ్జామ్"]
+    },
+    "answer": {
+      "en": "Exam dates are published on [portal or notice board] at least [days] days before the exam begins.",
+      "ta": "தேர்வு தேதிகள் [இணையதளம் அல்லது அறிவிப்புப் பலகை] இல் தேர்வு தொடங்குவதற்கு [நாட்கள்] நாட்களுக்கு முன் வெளியிடப்படும்.",
+      "te": "పరీక్ష తేదీలు [పోర్టల్ లేదా నోటీస్ బోర్డ్]లో పరీక్ష ప్రారంభానికి కనీసం [రోజులు] రోజుల ముందు ప్రకటించబడతాయి."
+    }
+  },
+  {
+    "id": 17,
+    "category": "exams",
+    "keywords": {
+      "en": ["result", "results", "marks", "grades"],
+      "ta": ["முடிவு", "முடிவுகள்", "மதிப்பெண்"],
+      "te": ["ఫలితాలు", "మార్కులు", "గ్రేడ్"]
+    },
+    "answer": {
+      "en": "Results are released on [portal] about [time after exam]. Use your register number to check.",
+      "ta": "முடிவுகள் [இணையதளத்தில்] தேர்வுக்குப் பிறகு [காலம்] அளவில் வெளியிடப்படும். பதிவு எண்ணைப் பயன்படுத்தவும்.",
+      "te": "ఫలితాలు [పోర్టల్]లో పరీక్ష తర్వాత సుమారు [సమయం]కు విడుదలవుతాయి. రిజిస్టర్ నంబర్‌తో చూడండి."
+    }
+  },
+  {
+    "id": 18,
+    "category": "exams",
+    "keywords": {
+      "en": ["revaluation", "re-evaluation", "recounting", "recheck"],
+      "ta": ["மறுமதிப்பீடு"],
+      "te": ["రీవాల్యుయేషన్", "పునర్మూల్యాంకనం"]
+    },
+    "answer": {
+      "en": "To apply for revaluation, submit the form at [office] within [days] days of result publication, with a fee of [amount].",
+      "ta": "மறுமதிப்பீடுக்கு முடிவு வெளியான [நாட்கள்] நாட்களுக்குள் [அலுவலகத்தில்] படிவத்தை [தொகை] கட்டணத்துடன் சமர்ப்பிக்கவும்.",
+      "te": "రీవాల్యుయేషన్ కోసం ఫలితాలు వెలువడిన [రోజులు] రోజుల్లోపు [కార్యాలయం]లో ఫారమ్, [మొత్తం] రుసుముతో సమర్పించండి."
+    }
+  },
+  {
+    "id": 19,
+    "category": "attendance",
+    "keywords": {
+      "en": ["attendance", "minimum attendance", "absent"],
+      "ta": ["வருகை", "வருகைப் பதிவு"],
+      "te": ["హాజరు", "అటెండెన్స్"]
+    },
+    "answer": {
+      "en": "The minimum attendance required is [percentage]%. Check your attendance on [portal].",
+      "ta": "குறைந்தபட்ச வருகை [சதவீதம்]%. உங்கள் வருகையை [இணையதளத்தில்] பார்க்கவும்.",
+      "te": "కనీస హాజరు [శాతం]%. మీ హాజరును [పోర్టల్]లో చూడండి."
+    }
+  },
+  {
+    "id": 20,
+    "category": "leave",
+    "keywords": {
+      "en": ["leave", "leave application", "permission", "medical leave"],
+      "ta": ["விடுப்பு", "அனுமதி"],
+      "te": ["సెలవు", "అనుమతి"]
+    },
+    "answer": {
+      "en": "To apply for leave, submit a written application to your [class advisor or HOD] with supporting documents.",
+      "ta": "விடுப்புக்கு ஆவண ஆதாரங்களுடன் [வகுப்பு ஆசிரியர் அல்லது துறைத் தலைவரிடம்] எழுத்துப்பூர்வ விண்ணப்பம் அளிக்கவும்.",
+      "te": "సెలవు కోసం ఆధారపత్రాలతో [క్లాస్ అడ్వైజర్ లేదా HOD]కు రాతపూర్వక దరఖాస్తు సమర్పించండి."
+    }
+  },
+  {
+    "id": 21,
+    "category": "scholarship",
+    "keywords": {
+      "en": ["scholarship", "scholarships", "financial aid"],
+      "ta": ["உதவித்தொகை"],
+      "te": ["స్కాలర్‌షిప్"]
+    },
+    "answer": {
+      "en": "Scholarship applications open on [date] through [portal]. Eligibility and documents are listed there.",
+      "ta": "உதவித்தொகை விண்ணப்பங்கள் [தேதி] அன்று [இணையதளம்] வழியாகத் தொடங்கும்.",
+      "te": "స్కాలర్‌షిప్ దరఖాస్తులు [తేదీ] నుండి [పోర్టల్] ద్వారా ప్రారంభమవుతాయి."
+    }
+  },
+  {
+    "id": 22,
+    "category": "admission",
+    "keywords": {
+      "en": ["admission", "admissions", "apply for course", "join college"],
+      "ta": ["சேர்க்கை"],
+      "te": ["అడ్మిషన్", "ప్రవేశం"]
+    },
+    "answer": {
+      "en": "Admissions for [year] open on [date]. Apply online at [website] and bring [documents] for verification.",
+      "ta": "[ஆண்டு] சேர்க்கை [தேதி] அன்று தொடங்கும். [இணையதளத்தில்] விண்ணப்பித்து [ஆவணங்களை] கொண்டு வரவும்.",
+      "te": "[సంవత్సరం] అడ్మిషన్లు [తేదీ] నుండి ప్రారంభమవుతాయి. [వెబ్‌సైట్]లో దరఖాస్తు చేసి [పత్రాలు] తీసుకురండి."
+    }
+  },
+  {
+    "id": 23,
+    "category": "placement",
+    "keywords": {
+      "en": ["placement", "placements", "job", "internship"],
+      "ta": ["வேலைவாய்ப்பு", "பயிற்சி"],
+      "te": ["ప్లేస్‌మెంట్", "ఉద్యోగం", "ఇంటర్న్‌షిప్"]
+    },
+    "answer": {
+      "en": "The placement cell helps with jobs and internships. Visit [placement office] or check [website] for recruitment drives.",
+      "ta": "வேலைவாய்ப்பு பிரிவு வேலை மற்றும் பயிற்சிக்கு உதவுகிறது. [அலுவலகத்தை] அல்லது [இணையதளத்தை] பார்க்கவும்.",
+      "te": "ప్లేస్‌మెంట్ సెల్ ఉద్యోగాలు, ఇంటర్న్‌షిప్‌లకు సహాయపడుతుంది. [కార్యాలయాన్ని] లేదా [వెబ్‌సైట్]ను సందర్శించండి."
+    }
+  },
+  {
+    "id": 24,
+    "category": "grievance",
+    "keywords": {
+      "en": ["complaint", "grievance", "problem", "raise issue"],
+      "ta": ["புகார்", "குறை"],
+      "te": ["ఫిర్యాదు", "సమస్య"]
+    },
+    "answer": {
+      "en": "To raise a complaint, write to [grievance email] or visit [office]. You should get a response within [days] days.",
+      "ta": "புகார் அளிக்க [மின்னஞ்சலுக்கு] எழுதவும் அல்லது [அலுவலகத்தை] அணுகவும். [நாட்கள்] நாட்களுக்குள் பதில் கிடைக்கும்.",
+      "te": "ఫిర్యాదు చేయడానికి [ఇమెయిల్‌కు] రాయండి లేదా [కార్యాలయాన్ని] సందర్శించండి. [రోజులు] రోజుల్లో సమాధానం వస్తుంది."
+    }
+  },
+  {
+    "id": 25,
+    "category": "lost_and_found",
+    "keywords": {
+      "en": ["lost", "found", "lost item", "lost id"],
+      "ta": ["தொலைந்த", "கண்டெடுக்கப்பட்ட"],
+      "te": ["పోయిన", "దొరికిన"]
+    },
+    "answer": {
+      "en": "For lost items, contact [lost and found location]. If you lose your ID card, report it at [office] right away.",
+      "ta": "தொலைந்த பொருட்களுக்கு [இடத்தை] அணுகவும். அடையாள அட்டை தொலைந்தால் உடனே [அலுவலகத்தில்] தெரிவிக்கவும்.",
+      "te": "పోయిన వస్తువుల కోసం [స్థలాన్ని] సంప్రదించండి. గుర్తింపు కార్డు పోతే వెంటనే [కార్యాలయంలో] తెలియజేయండి."
+    }
+  },
+  {
+    "id": 26,
+    "category": "medical",
+    "keywords": {
+      "en": ["medical", "clinic", "doctor", "health", "sick"],
+      "ta": ["மருத்துவம்", "மருத்துவமனை", "உடல்நலம்"],
+      "te": ["వైద్యం", "క్లినిక్", "ఆరోగ్యం"]
+    },
+    "answer": {
+      "en": "The campus clinic is at [location] and is open [timings]. In an emergency, call [emergency number].",
+      "ta": "கல்லூரி மருத்துவமனை [இடம்] இல் [நேரம்] திறந்திருக்கும். அவசரத்தில் [எண்ணை] அழைக்கவும்.",
+      "te": "క్యాంపస్ క్లినిక్ [స్థలం]లో [సమయం] తెరిచి ఉంటుంది. అత్యవసర పరిస్థితిలో [నంబర్‌కు] కాల్ చేయండి."
+    }
+  },
+  {
+    "id": 27,
+    "category": "parking",
+    "keywords": {
+      "en": ["parking", "vehicle", "two wheeler", "bike"],
+      "ta": ["வாகன நிறுத்தம்", "பார்க்கிங்"],
+      "te": ["పార్కింగ్", "వాహనం"]
+    },
+    "answer": {
+      "en": "Vehicle parking is at [location]. Register your vehicle at [office] to get a parking permit.",
+      "ta": "வாகன நிறுத்தம் [இடம்] இல் உள்ளது. அனுமதி பெற [அலுவலகத்தில்] வாகனத்தைப் பதிவு செய்யவும்.",
+      "te": "వాహనాల పార్కింగ్ [స్థలం]లో ఉంది. అనుమతి కోసం [కార్యాలయంలో] వాహనాన్ని నమోదు చేయండి."
+    }
+  },
+  {
+    "id": 28,
+    "category": "portal",
+    "keywords": {
+      "en": ["email", "college email", "portal", "login", "password"],
+      "ta": ["மின்னஞ்சல்", "கடவுச்சொல்"],
+      "te": ["ఇమెయిల్", "పాస్‌వర్డ్", "పోర్టల్"]
+    },
+    "answer": {
+      "en": "Log in to [student portal] with your college email. To reset your password, contact [IT helpdesk].",
+      "ta": "கல்லூரி மின்னஞ்சல் மூலம் [மாணவர் இணையதளத்தில்] உள்நுழையவும். கடவுச்சொல் மாற்ற [IT உதவி மையத்தை] தொடர்பு கொள்ளவும்.",
+      "te": "కాలేజీ ఇమెయిల్‌తో [స్టూడెంట్ పోర్టల్]లో లాగిన్ అవ్వండి. పాస్‌వర్డ్ మార్చడానికి [IT హెల్ప్‌డెస్క్]ను సంప్రదించండి."
+    }
+  },
+  {
+    "id": 29,
+    "category": "office_hours",
+    "keywords": {
+      "en": ["office hours", "office timing", "admin office", "principal"],
+      "ta": ["அலுவலக நேரம்", "முதல்வர்"],
+      "te": ["ఆఫీస్ సమయం", "ప్రిన్సిపాల్"]
+    },
+    "answer": {
+      "en": "The administrative office is open [days] from [opening time] to [closing time]. The principal's office is on [floor].",
+      "ta": "நிர்வாக அலுவலகம் [நாட்கள்] அன்று [தொடக்க நேரம்] முதல் [முடிவு நேரம்] வரை திறந்திருக்கும். முதல்வர் அலுவலகம் [தளம்] இல் உள்ளது.",
+      "te": "అడ్మినిస్ట్రేటివ్ ఆఫీస్ [రోజులు] న [ప్రారంభ సమయం] నుండి [ముగింపు సమయం] వరకు తెరిచి ఉంటుంది. ప్రిన్సిపాల్ ఆఫీస్ [అంతస్తు]లో ఉంది."
+    }
+  },
+  {
+    "id": 30,
+    "category": "procedures",
+    "keywords": {
+      "en": ["noc", "no objection", "study certificate", "conduct certificate"],
+      "ta": ["தடையில்லா சான்று"],
+      "te": ["ఎన్‌ఓసీ", "నో అబ్జెక్షన్"]
+    },
+    "answer": {
+      "en": "For a No Objection Certificate or study certificate, apply at [office] with [documents]. Processing takes [time].",
+      "ta": "தடையில்லா சான்றுக்கு [அலுவலகத்தில்] [ஆவணங்களுடன்] விண்ணப்பிக்கவும். [நேரம்] ஆகும்.",
+      "te": "నో అబ్జెక్షన్ సర్టిఫికేట్ కోసం [కార్యాలయం]లో [పత్రాలతో] దరఖాస్తు చేయండి. [సమయం] పడుతుంది."
+    }
+  }
+]

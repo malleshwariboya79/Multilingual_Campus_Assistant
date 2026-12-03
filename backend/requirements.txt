@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]
+python-multipart
+httpx
+gTTS
+SpeechRecognition
+sqlalchemy>=2.0
+PyJWT>=2.8
+# Optional, only if STT_PROVIDER=whisper:
+# openai-whisper

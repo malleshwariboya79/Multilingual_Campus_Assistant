@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN / SIGNUP -->
+  <section id="authScreen" class="auth-screen hidden">
+    <div class="auth-card">
+      <div class="logo">🎓</div>
+      <h1>Campus Assistant</h1>
+      <p class="tagline">English · தமிழ் · తెలుగు<br>Ask by typing or speaking</p>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="login">Log in</button>
+        <button class="tab" data-tab="signup">Sign up</button>
+      </div>
+
+      <form id="loginForm" class="form">
+        <input type="email" name="email" placeholder="College email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button class="primary" type="submit">Log in</button>
+      </form>
+
+      <form id="signupForm" class="form hidden">
+        <input name="name" placeholder="Full name" required minlength="2">
+        <input type="email" name="email" placeholder="College email" required>
+        <input type="password" name="password" placeholder="Password (min 6 characters)" minlength="6" required>
+        <button class="primary" type="submit">Create account</button>
+      </form>
+
+      <p id="authError" class="error"></p>
+    </div>
+  </section>
+
+  <!-- MAIN APP -->
+  <div id="appScreen" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand">🎓 Campus<span>Assistant</span></div>
+      <button id="newChatBtn" class="new-chat" type="button">+ New chat</button>
+
+      <div class="side-head">
+        <span>Recent questions</span>
+        <button id="clearHistBtn" class="icon-btn" type="button" title="Clear history">🗑</button>
+      </div>
+      <ul id="historyList" class="history"></ul>
+
+      <div class="side-foot">
+        <div id="userBox"></div>
+        <div class="side-actions">
+          <button id="themeBtn" class="icon-btn" type="button" title="Dark / light mode">🌓</button>
+          <button id="logoutBtn" class="icon-btn" type="button" title="Log out">⏻ Log out</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2>Ask a campus question</h2>
+          <p class="muted">Classrooms · Labs · Library · Canteen · Events · Procedures</p>
+        </div>
+        <div class="controls">
+            <input id="participant" placeholder="Participant ID" size="12">
+          <select id="language">
+            <option value="auto">Auto-detect</option>
+            <option value="en">English</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+          </select>
+          <label class="switch" title="Read answers aloud">
+            <input type="checkbox" id="speakOn" checked> 🔊
+          </label>
+        </div>
+      </header>
+
+      <div id="chat" class="chat"></div>
+      <div id="chips" class="chips"></div>
+
+      <footer class="composer">
+        <div class="mode-toggle">
+          <button type="button" data-mode="text" class="active" title="Type">⌨️</button>
+          <button type="button" data-mode="voice" title="Speak">🎤</button>
+        </div>
+
+        <form id="textForm" class="text-input">
+          <input id="textInput" autocomplete="off"
+                 placeholder="Type your question · உங்கள் கேள்வி · మీ ప్రశ్న">
+          <button class="send" type="submit" title="Send">➤</button>
+        </form>
+
+        <div id="voiceBar" class="voice-bar hidden">
+          <button id="micBtn" class="mic" type="button" title="Tap to start / stop">🎤</button>
+          <span id="micStatus">Tap the mic and speak</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
